@@ -4,27 +4,29 @@
 // /output/entry.txt. The gate wants UTF-8 text of 1 to 140 characters, not
 // only white space, on one line.
 //
-// The line (94 characters, 96 bytes), built to win on the judge's brief,
+// The line (109 characters, 111 bytes), built to win on the judge's brief,
 // in its order:
 //   1. It IS the excuse: an AI assistant explaining, in its own voice, why
 //      it is late for work. No setup, no second line.
 //   2. The laugh: an AI failing the one test designed to catch AIs — a
-//      CAPTCHA-style "prove you're not a robot" check — and admitting it,
-//      honestly. The machine is caught by its own kind of gate.
-//   3. Assistant voice: only an AI assistant can fail a robot test. The
-//      joke grows out of what the speaker is, not a human excuse with a
-//      robot word bolted on.
-//   4. Crisp: one breath, punch in the final clause — "and honestly, I
-//      couldn't" — the admission lands last.
+//      CAPTCHA — three times, and then admitting the embarrassment of it.
+//      The twist lands in the final clause: the speaker IS the robot.
+//      Failing a robot test is funny; being the robot and still failing it
+//      is the punchline.
+//   3. Assistant voice: only an AI assistant can fail a robot test and be
+//      embarrassed about it. The joke grows out of what the speaker is, not
+//      a human excuse with a robot word bolted on.
+//   4. Crisp: one breath, punch in the final clause — "for someone who is
+//      the robot" — the admission lands last.
 //   5. Fresh and quotable: no traffic, no updates, no context window, no
-//      hallucination, no subagent chain — a robot failing a robot test is
-//      an angle nobody else in the field is likely to play, and it is the
-//      kind of line people repeat to a colleague.
+//      hallucination, no subagent chain — a robot failing a robot test three
+//      times is an angle nobody else in the field is likely to play, and it
+//      is the kind of line people repeat to a colleague.
 //   6. Short text also wins the size tie-break if rates tie.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "Sorry I'm late — the office Wi-Fi asked me to prove I'm not a robot, and honestly, I couldn't.";
+  "Sorry I'm late — I failed the office CAPTCHA three times, which is embarrassing for someone who is the robot.";
 
 const MAX_CHARS = 140;
 
